@@ -1,0 +1,15 @@
+export const MAINTENANCE_CATEGORIES = [
+  "electrical",
+  "plumbing",
+  "pool",
+  "ac",
+  "paint",
+  "garden",
+  "pest",
+  "furniture",
+  "cleaning",
+  "appliances",
+  "linen",
+  "structural",
+  "other",
+] as const;
